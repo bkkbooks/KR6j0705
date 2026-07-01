@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0705/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經圓通疏前茅
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X14/X14n0297.xml
+    old_id: X14n0297
+hash: sha256:4a2b31c3fde1b10826168c52d23fd80f9eefee3f643de52cedd76b1f13aeb04e

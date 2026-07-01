@@ -1,0 +1,114 @@
+canonical_identifier: bkk:krp/KR6j0705/v1
+canonical_location: https://kanripo.org/bkk/KR6j0705/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞嚴經圓通疏前茅
+  identifiers:
+    alt_id:
+    - X14n0297
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X14/X14n0297.xml
+    old_id: X14n0297
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0705_000.yaml, hash: 'sha256:4a2b31c3fde1b10826168c52d23fd80f9eefee3f643de52cedd76b1f13aeb04e'}
+  - {seq: 1, filename: KR6j0705_001.yaml, hash: 'sha256:fbc531970eae8875a4ed8c9bb53f054097c4900e94d2ce97c3e1a50cbed2c508'}
+  - {seq: 2, filename: KR6j0705_002.yaml, hash: 'sha256:86074b4ededd4ba6cde76f599758c89ffa6463da86eda7c83db0fb5a3f0976fd'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0705_001.markers.yaml, hash: 'sha256:f822ff6d97325acc04cea830081c8c4039769830f1e657f4c9476ab97fbcd083'}
+  - {seq: 2, role: markers, filename: assets/KR6j0705_002.markers.yaml, hash: 'sha256:fcdec1abc90f6d91b46d236ce067866a6695ce062e526dbd9986d121b6ab7956'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0705_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 16060
+  label: 楞嚴圓通疏前茅卷之上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0705_X_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 敘緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0705_X_001-mulu-2
+    span:
+    - body
+    - 251
+    - 251
+  label: 敘承稟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0705_X_001-mulu-3
+    span:
+    - body
+    - 489
+    - 489
+  label: 會異同
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0705_X_001-mulu-4
+    span:
+    - body
+    - 2149
+    - 2149
+  label: 明科判
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0705_X_001-mulu-5
+    span:
+    - body
+    - 2472
+    - 2472
+  label: 雪疑謗
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0705_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 17005
+  label: 楞嚴圓通疏前茅卷之下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0705_X_002-mulu-1
+    span:
+    - body
+    - 12047
+    - 12047
+  label: 一百八問
+  type: mulu
+  level: 1
+hash: sha256:23ec9d79f22c2905647874e3baf0c3b2571d83411d65112132e57fb35578bf84
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
